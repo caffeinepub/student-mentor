@@ -1,0 +1,310 @@
+{
+  "kind": "build_request",
+  "title": "Build college student mentoring system with activity tracking and report generation",
+  "projectName": "Student Mentor",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a backend data model for students that stores student ID, name, contact information, enrollment details, and metadata (created date, last updated)",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "a college student mentoring system for teacher to manager students information"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Student records can be created with all required fields",
+        "Student records can be retrieved by ID",
+        "Student records can be updated",
+        "Student records include timestamp metadata"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Create a backend data model for curricular activities that links to students and stores activity name, subject/course, date, description, performance metrics, and grades",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Teacher should be able to add and track students curricular and extra-curricular activities"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Curricular activities can be added for any student",
+        "Activities include date and performance information",
+        "Activities can be queried by student ID",
+        "Multiple activities can be stored per student"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create a backend data model for extra-curricular activities that links to students and stores activity name, category (sports, clubs, volunteer work, etc.), date, description, achievements, and participation level",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Teacher should be able to add and track students curricular and extra-curricular activities"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Extra-curricular activities can be added for any student",
+        "Activities are categorized by type",
+        "Activities can be queried by student ID",
+        "Multiple activities can be stored per student"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Implement backend functions to add new students, update student information, retrieve student details, and list all students",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "teacher to manager students information"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Teachers can add new student records",
+        "Teachers can update existing student information",
+        "Teachers can view individual student details",
+        "Teachers can see a list of all students"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Implement backend functions to add, update, and retrieve curricular activities for specific students",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Teacher should be able to add and track students curricular and extra-curricular activities"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Teachers can add new curricular activities for any student",
+        "Teachers can update existing curricular activity records",
+        "Teachers can retrieve all curricular activities for a specific student"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Implement backend functions to add, update, and retrieve extra-curricular activities for specific students",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Teacher should be able to add and track students curricular and extra-curricular activities"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Teachers can add new extra-curricular activities for any student",
+        "Teachers can update existing extra-curricular activity records",
+        "Teachers can retrieve all extra-curricular activities for a specific student"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Implement backend function to generate a comprehensive report for a student that aggregates student information, all curricular activities, all extra-curricular activities, and calculates summary statistics (total activities, performance averages, participation trends)",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Teacher should be able to generate report based on the information"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Report includes complete student profile",
+        "Report lists all curricular activities with performance data",
+        "Report lists all extra-curricular activities with achievements",
+        "Report includes calculated summary statistics",
+        "Report data is returned in a structured format"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Create a frontend dashboard page that displays a list of all students with basic information and actions to view details, add activities, or generate reports",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "teacher to manager students information"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Dashboard shows all students in an organized list or grid",
+        "Each student card shows key information (name, ID, enrollment details)",
+        "Quick action buttons are available for each student",
+        "Dashboard is the main landing page after authentication"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Create a frontend form and UI to add new students with all required fields (name, student ID, contact information, enrollment details)",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Teacher should be able to add"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Form includes all student information fields",
+        "Form validates required fields before submission",
+        "Success message appears after adding a student",
+        "New student appears in the dashboard list"
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Create a frontend student detail page that shows complete student information and lists all curricular and extra-curricular activities with the ability to add new activities",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "track students curricular and extra-curricular activities"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Page displays complete student profile",
+        "Curricular activities are shown in a separate section",
+        "Extra-curricular activities are shown in a separate section",
+        "Teachers can add new activities from this page",
+        "Activities are organized by date or category"
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "text": "Create frontend forms to add and edit curricular activities including activity name, subject, date, description, performance metrics, and grades",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Teacher should be able to add and track students curricular"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Form includes all curricular activity fields",
+        "Date picker is provided for activity dates",
+        "Form validates required fields",
+        "Activities are immediately visible after adding"
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "text": "Create frontend forms to add and edit extra-curricular activities including activity name, category, date, description, achievements, and participation level",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Teacher should be able to add and track students extra-curricular activities"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Form includes all extra-curricular activity fields",
+        "Category dropdown provides common activity types",
+        "Date picker is provided for activity dates",
+        "Form validates required fields",
+        "Activities are immediately visible after adding"
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "text": "Create a frontend report generation page that displays a comprehensive student report including student information, all activities, summary statistics, and visual charts showing performance trends and activity distribution",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Teacher should be able to generate report based on the information"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Report shows complete student profile at the top",
+        "Curricular activities section includes performance data and grades",
+        "Extra-curricular activities section includes achievements",
+        "Summary statistics are displayed prominently",
+        "Visual charts show activity trends and distributions",
+        "Report is well-formatted and print-friendly"
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "text": "Implement a download functionality that allows teachers to export student reports as PDF files that can be shared with parents externally",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1",
+          "msg-2"
+        ],
+        "quotes": [
+          "share it with parents through email",
+          "I'll create a way for teachers to download/share reports"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Download button is available on the report page",
+        "PDF export maintains report formatting and charts",
+        "Downloaded PDF is named appropriately with student name and date",
+        "PDF is ready to be shared via email by the teacher"
+      ]
+    },
+    {
+      "id": "REQ-15",
+      "text": "Design a professional, academic-themed visual style with a warm, trustworthy color palette (earth tones, greens, or warm neutrals), clear typography suitable for educational contexts, and clean layouts that prioritize readability and data organization with distinct sections for different types of information",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Color scheme evokes professionalism and trust suitable for an educational setting",
+        "Typography is highly legible with clear hierarchy",
+        "Layout provides clear visual separation between student info, activities, and reports",
+        "Design is consistent across all pages"
+      ]
+    }
+  ],
+  "constraints": [
+    "Email integration is not supported; reports must be downloadable for external sharing",
+    "All Motoko backend logic must reside in a single main actor file"
+  ],
+  "nonGoals": [
+    "Direct email sending functionality",
+    "Parent login or parent portal features",
+    "Real-time notifications or messaging between teachers and parents",
+    "Integration with external student information systems",
+    "Multi-tenancy or multiple school support"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "A college student mentoring system where teachers can manage student information, track both curricular and extra-curricular activities, and generate reports for parents",
+  "architectural_notes": [
+    "Email integration not supported by platform - reports will use download/share functionality instead"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-frontend-dashboard-page-that-displays-a-list-of-all-students-with-basic-information-and-actions-to-view-details-add-activities-or-generate-reports",
+      "title": "Create a frontend dashboard page that displays a list of all students with basic information and actions to view details, add activities, or generate reports",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-frontend-form-and-ui-to-add-new-students-with-all-required-fields-name-student-id-contact-information-enrollment-details",
+      "title": "Create a frontend form and UI to add new students with all required fields (name, student ID, contact information, enrollment details)",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-frontend-student-detail-page-that-shows-complete-student-information-and-lists-all-curricular-and-extra-curricular-activities-with-the-ability-to-add-new-activities",
+      "title": "Create a frontend student detail page that shows complete student information and lists all curricular and extra-curricular activities with the ability to add new activities",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-frontend-forms-to-add-and-edit-curricular-activities-including-activity-name-subject-date-description-performance-metrics-and-grades",
+      "title": "Create frontend forms to add and edit curricular activities including activity name, subject, date, description, performance metrics, and grades",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-frontend-forms-to-add-and-edit-extra-curricular-activities-including-activity-name-category-date-description-achievements-and-participation-level",
+      "title": "Create frontend forms to add and edit extra-curricular activities including activity name, category, date, description, achievements, and participation level",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-frontend-report-generation-page-that-displays-a-comprehensive-student-report-including-student-information-all-activities-summary-statistics-and-visual-charts-showing-performance-trends-and-activity-distribution",
+      "title": "Create a frontend report generation page that displays a comprehensive student report including student information, all activities, summary statistics, and visual charts showing performance trends and activity distribution",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-download-functionality-that-allows-teachers-to-export-student-reports-as-pdf-files-that-can-be-shared-with-parents-externally",
+      "title": "Implement a download functionality that allows teachers to export student reports as PDF files that can be shared with parents externally",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-a-professional-academic-themed-visual-style-with-a-warm-trustworthy-color-palette-earth-tones-greens-or-warm-neutrals-clear-typography-suitable-for-educational-contexts-and-clean-layouts-that-prioritize-readability-and-data-organization-with-distinct-sections-for-different-types-of-information",
+      "title": "Design a professional, academic-themed visual style with a warm, trustworthy color palette (earth tones, greens, or warm neutrals), clear typography suitable for educational contexts, and clean layouts that prioritize readability and data organization with distinct sections for different types of information",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Student information management system",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Track students' curricular activities",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Track students' extra-curricular activities",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Generate reports based on student information and activities",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Share reports with parents (download/share functionality as email not supported)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Create a backend data model for students that stores student ID, name, contact information, enrollment details, and metadata (created date, last updated)",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Create a backend data model for curricular activities that links to students and stores activity name, subject/course, date, description, performance metrics, and grades",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Create a backend data model for extra-curricular activities that links to students and stores activity name, category (sports, clubs, volunteer work, etc.), date, description, achievements, and participation level",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Implement backend functions to add new students, update student information, retrieve student details, and list all students",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Implement backend functions to add, update, and retrieve curricular activities for specific students",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-11",
+      "summary": "Implement backend functions to add, update, and retrieve extra-curricular activities for specific students",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-12",
+      "summary": "Implement backend function to generate a comprehensive report for a student that aggregates student information, all curricular activities, all extra-curricular activities, and calculates summary statistics (total activities, performance averages, participation trends)",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Student Mentor",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

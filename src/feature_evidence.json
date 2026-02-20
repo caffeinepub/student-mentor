@@ -1,0 +1,177 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-frontend-dashboard-page-that-displays-a-list-of-all-students-with-basic-information-and-actions-to-view-details-add-activities-or-generate-reports",
+      "featureTitle": "Create a frontend dashboard page that displays a list of all students with basic information and actions to view details, add activities, or generate reports",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/Dashboard.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-frontend-form-and-ui-to-add-new-students-with-all-required-fields-name-student-id-contact-information-enrollment-details",
+      "featureTitle": "Create a frontend form and UI to add new students with all required fields (name, student ID, contact information, enrollment details)",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/AddStudent.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-frontend-student-detail-page-that-shows-complete-student-information-and-lists-all-curricular-and-extra-curricular-activities-with-the-ability-to-add-new-activities",
+      "featureTitle": "Create a frontend student detail page that shows complete student information and lists all curricular and extra-curricular activities with the ability to add new activities",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/StudentDetail.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-frontend-forms-to-add-and-edit-curricular-activities-including-activity-name-subject-date-description-performance-metrics-and-grades",
+      "featureTitle": "Create frontend forms to add and edit curricular activities including activity name, subject, date, description, performance metrics, and grades",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/AddCurricularActivity.tsx",
+        "frontend/src/pages/EditCurricularActivity.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-11"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-frontend-forms-to-add-and-edit-extra-curricular-activities-including-activity-name-category-date-description-achievements-and-participation-level",
+      "featureTitle": "Create frontend forms to add and edit extra-curricular activities including activity name, category, date, description, achievements, and participation level",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/AddExtraCurricularActivity.tsx",
+        "frontend/src/pages/EditExtraCurricularActivity.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-12"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-frontend-report-generation-page-that-displays-a-comprehensive-student-report-including-student-information-all-activities-summary-statistics-and-visual-charts-showing-performance-trends-and-activity-distribution",
+      "featureTitle": "Create a frontend report generation page that displays a comprehensive student report including student information, all activities, summary statistics, and visual charts showing performance trends and activity distribution",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/ReportCharts.tsx",
+        "frontend/src/pages/StudentReport.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-13"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-a-download-functionality-that-allows-teachers-to-export-student-reports-as-pdf-files-that-can-be-shared-with-parents-externally",
+      "featureTitle": "Implement a download functionality that allows teachers to export student reports as PDF files that can be shared with parents externally",
+      "files": [
+        "frontend/src/pages/StudentReport.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-14"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-design-a-professional-academic-themed-visual-style-with-a-warm-trustworthy-color-palette-earth-tones-greens-or-warm-neutrals-clear-typography-suitable-for-educational-contexts-and-clean-layouts-that-prioritize-readability-and-data-organization-with-distinct-sections-for-different-types-of-information",
+      "featureTitle": "Design a professional, academic-themed visual style with a warm, trustworthy color palette (earth tones, greens, or warm neutrals), clear typography suitable for educational contexts, and clean layouts that prioritize readability and data organization with distinct sections for different types of information",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Layout.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-15"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

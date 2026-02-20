@@ -1,0 +1,18 @@
+{
+  "frontend/src/index.css": "Global styles with academic-themed OKLCH color system featuring warm earth tones (terracotta, sage green, olive) for both light and dark modes, plus print-specific styles for reports.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending the theme with academic color palette, Inter font family, custom shadows, and maintaining all default animation settings.",
+  "frontend/src/App.tsx": "Main application component with TanStack Router setup, authentication flow, profile setup handling, and all route definitions for the student mentoring system.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for all backend operations including student management, curricular/extra-curricular activities, user profiles, and report generation with proper cache invalidation.",
+  "frontend/src/components/Layout.tsx": "Shared layout component providing consistent header with branding, user profile display, logout functionality, main content area, and footer with attribution.",
+  "frontend/src/components/LoginPrompt.tsx": "Authentication screen with Internet Identity login, displaying app branding and description for unauthenticated users.",
+  "frontend/src/components/ProfileSetup.tsx": "Profile creation form shown to new users after authentication to collect their name and role information.",
+  "frontend/src/pages/Dashboard.tsx": "Main dashboard displaying all students in a grid layout with quick actions for viewing details and generating reports, plus empty state for new users.",
+  "frontend/src/pages/AddStudent.tsx": "Form page for adding new students with fields for ID, name, contact information, and enrollment details with validation.",
+  "frontend/src/pages/StudentDetail.tsx": "Comprehensive student detail page with tabbed interface showing student information, curricular activities, and extra-curricular activities with edit capabilities.",
+  "frontend/src/pages/AddCurricularActivity.tsx": "Form for adding curricular activities including name, subject, date, description, performance metrics, grade, and completion status.",
+  "frontend/src/pages/EditCurricularActivity.tsx": "Form for editing existing curricular activities with pre-populated data and same fields as add form.",
+  "frontend/src/pages/AddExtraCurricularActivity.tsx": "Form for adding extra-curricular activities with category dropdown, participation level selector, and achievement tracking.",
+  "frontend/src/pages/EditExtraCurricularActivity.tsx": "Form for editing existing extra-curricular activities with pre-populated data and same fields as add form.",
+  "frontend/src/pages/StudentReport.tsx": "Comprehensive student report page displaying profile, summary statistics, all activities, and print/download functionality with professional formatting.",
+  "frontend/src/components/ReportCharts.tsx": "Chart components using Recharts to visualize academic performance trends (bar chart) and extra-curricular activity distribution (pie chart) with academic color palette."
+}

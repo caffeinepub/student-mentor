@@ -1,0 +1,262 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Student Mentor Frontend Implementation Plan",
+  "requirements": [
+    {
+      "id": "REQ-8",
+      "summary": "Create a frontend dashboard page that displays a list of all students with basic information and actions to view details, add activities, or generate reports",
+      "acceptanceCriteria": [
+        "Dashboard shows all students in an organized list or grid",
+        "Each student card shows key information (name, ID, enrollment details)",
+        "Quick action buttons are available for each student",
+        "Dashboard is the main landing page after authentication"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Dashboard.tsx",
+          "operation": "create",
+          "description": "Create the main dashboard page that fetches and displays all students using getAllStudents backend capability. Display students in a grid layout with cards showing name, ID, and enrollment details. Include action buttons for viewing details, generating reports, and quick links to add activities. Use the authorization component to ensure only authenticated users can access this page."
+        },
+        {
+          "path": "frontend/src/hooks/useStudents.ts",
+          "operation": "create",
+          "description": "Create a React Query hook to fetch all students using getAllStudents backend capability. Include proper error handling and loading states."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for Dashboard component at '/' path and set it as the default landing page after authentication. Wire the Dashboard into the router configuration."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Create a frontend form and UI to add new students with all required fields (name, student ID, contact information, enrollment details)",
+      "acceptanceCriteria": [
+        "Form includes all student information fields",
+        "Form validates required fields before submission",
+        "Success message appears after adding a student",
+        "New student appears in the dashboard list"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/AddStudent.tsx",
+          "operation": "create",
+          "description": "Create a page with a form to add new students. Include input fields for student ID, name, contact information, and enrollment details. Validate all required fields before submission. Call addStudent backend capability on form submission. Show success notification after successful submission and navigate back to dashboard."
+        },
+        {
+          "path": "frontend/src/hooks/useAddStudent.ts",
+          "operation": "create",
+          "description": "Create a React Query mutation hook for adding students using addStudent backend capability. Include optimistic updates to invalidate the students list query after successful submission."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for AddStudent component at '/students/add' path and wire it into the router configuration."
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Create a frontend student detail page that shows complete student information and lists all curricular and extra-curricular activities with the ability to add new activities",
+      "acceptanceCriteria": [
+        "Page displays complete student profile",
+        "Curricular activities are shown in a separate section",
+        "Extra-curricular activities are shown in a separate section",
+        "Teachers can add new activities from this page",
+        "Activities are organized by date or category"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/StudentDetail.tsx",
+          "operation": "create",
+          "description": "Create a student detail page that fetches and displays complete student information using getStudent backend capability. Fetch curricular activities using getCurricularActivitiesByStudentId and extra-curricular activities using getExtraCurricularActivitiesByStudentId. Display activities in separate sections sorted by date. Include buttons to add new activities and generate reports."
+        },
+        {
+          "path": "frontend/src/hooks/useStudent.ts",
+          "operation": "create",
+          "description": "Create a React Query hook to fetch student details by ID using getStudent backend capability. Include proper error handling for invalid student IDs."
+        },
+        {
+          "path": "frontend/src/hooks/useCurricularActivities.ts",
+          "operation": "create",
+          "description": "Create a React Query hook to fetch curricular activities for a student using getCurricularActivitiesByStudentId backend capability."
+        },
+        {
+          "path": "frontend/src/hooks/useExtraCurricularActivities.ts",
+          "operation": "create",
+          "description": "Create a React Query hook to fetch extra-curricular activities for a student using getExtraCurricularActivitiesByStudentId backend capability."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for StudentDetail component at '/students/:id' path with dynamic student ID parameter. Wire it into the router configuration."
+        }
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "summary": "Create frontend forms to add and edit curricular activities including activity name, subject, date, description, performance metrics, and grades",
+      "acceptanceCriteria": [
+        "Form includes all curricular activity fields",
+        "Date picker is provided for activity dates",
+        "Form validates required fields",
+        "Activities are immediately visible after adding"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/AddCurricularActivity.tsx",
+          "operation": "create",
+          "description": "Create a form page to add curricular activities. Include fields for activity name, subject, date (with date picker), description, performance metrics (score, completed, feedback), and grade. Validate required fields and call addCurricularActivity backend capability on submission. Navigate back to student detail page after success."
+        },
+        {
+          "path": "frontend/src/pages/EditCurricularActivity.tsx",
+          "operation": "create",
+          "description": "Create a form page to edit existing curricular activities. Pre-populate form fields with existing activity data. Call updateCurricularActivity backend capability on submission. Navigate back to student detail page after success."
+        },
+        {
+          "path": "frontend/src/hooks/useAddCurricularActivity.ts",
+          "operation": "create",
+          "description": "Create a React Query mutation hook for adding curricular activities using addCurricularActivity backend capability. Invalidate curricular activities query after successful submission."
+        },
+        {
+          "path": "frontend/src/hooks/useUpdateCurricularActivity.ts",
+          "operation": "create",
+          "description": "Create a React Query mutation hook for updating curricular activities using updateCurricularActivity backend capability. Invalidate curricular activities query after successful update."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add routes for AddCurricularActivity at '/students/:id/activities/curricular/add' and EditCurricularActivity at '/students/:id/activities/curricular/:activityId/edit'. Wire them into the router configuration."
+        }
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "summary": "Create frontend forms to add and edit extra-curricular activities including activity name, category, date, description, achievements, and participation level",
+      "acceptanceCriteria": [
+        "Form includes all extra-curricular activity fields",
+        "Category dropdown provides common activity types",
+        "Date picker is provided for activity dates",
+        "Form validates required fields",
+        "Activities are immediately visible after adding"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/AddExtraCurricularActivity.tsx",
+          "operation": "create",
+          "description": "Create a form page to add extra-curricular activities. Include fields for activity name, category (dropdown with options like sports, clubs, volunteer work, etc.), date (with date picker), description, achievements, and participation level. Validate required fields and call addExtraCurricularActivity backend capability on submission. Navigate back to student detail page after success."
+        },
+        {
+          "path": "frontend/src/pages/EditExtraCurricularActivity.tsx",
+          "operation": "create",
+          "description": "Create a form page to edit existing extra-curricular activities. Pre-populate form fields with existing activity data. Call updateExtraCurricularActivity backend capability on submission. Navigate back to student detail page after success."
+        },
+        {
+          "path": "frontend/src/hooks/useAddExtraCurricularActivity.ts",
+          "operation": "create",
+          "description": "Create a React Query mutation hook for adding extra-curricular activities using addExtraCurricularActivity backend capability. Invalidate extra-curricular activities query after successful submission."
+        },
+        {
+          "path": "frontend/src/hooks/useUpdateExtraCurricularActivity.ts",
+          "operation": "create",
+          "description": "Create a React Query mutation hook for updating extra-curricular activities using updateExtraCurricularActivity backend capability. Invalidate extra-curricular activities query after successful update."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add routes for AddExtraCurricularActivity at '/students/:id/activities/extracurricular/add' and EditExtraCurricularActivity at '/students/:id/activities/extracurricular/:activityId/edit'. Wire them into the router configuration."
+        }
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "summary": "Create a frontend report generation page that displays a comprehensive student report including student information, all activities, summary statistics, and visual charts showing performance trends and activity distribution",
+      "acceptanceCriteria": [
+        "Report shows complete student profile at the top",
+        "Curricular activities section includes performance data and grades",
+        "Extra-curricular activities section includes achievements",
+        "Summary statistics are displayed prominently",
+        "Visual charts show activity trends and distributions",
+        "Report is well-formatted and print-friendly"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/StudentReport.tsx",
+          "operation": "create",
+          "description": "Create a comprehensive student report page that fetches report data using generateStudentReport backend capability. Display student profile at the top, followed by summary statistics (total activities, average score, participation summary). Show curricular activities with performance metrics and grades in one section, and extra-curricular activities with achievements in another. Include visual charts (using recharts or similar) showing performance trends and activity distribution by category. Make the layout print-friendly with proper styling."
+        },
+        {
+          "path": "frontend/src/hooks/useStudentReport.ts",
+          "operation": "create",
+          "description": "Create a React Query hook to fetch student report data using generateStudentReport backend capability. Include proper loading and error states."
+        },
+        {
+          "path": "frontend/src/components/ReportCharts.tsx",
+          "operation": "create",
+          "description": "Create a component to render visual charts for the student report. Include charts for performance trends over time and activity distribution by category using a charting library compatible with React."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for StudentReport component at '/students/:id/report' path. Wire it into the router configuration."
+        }
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "summary": "Implement a download functionality that allows teachers to export student reports as PDF files that can be shared with parents externally",
+      "acceptanceCriteria": [
+        "Download button is available on the report page",
+        "PDF export maintains report formatting and charts",
+        "Downloaded PDF is named appropriately with student name and date",
+        "PDF is ready to be shared via email by the teacher"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/StudentReport.tsx",
+          "operation": "modify",
+          "description": "Add a download button to the report page that triggers PDF generation using a library like jsPDF or react-to-pdf. Ensure the PDF includes all report content including charts and maintains formatting. Name the PDF file using pattern 'StudentReport_[StudentName]_[Date].pdf'."
+        },
+        {
+          "path": "frontend/src/utils/pdfExport.ts",
+          "operation": "create",
+          "description": "Create utility functions to export the student report as PDF. Include functions to format the report content, embed charts as images, and generate the PDF file with proper styling."
+        }
+      ]
+    },
+    {
+      "id": "REQ-15",
+      "summary": "Design a professional, academic-themed visual style with a warm, trustworthy color palette (earth tones, greens, or warm neutrals), clear typography suitable for educational contexts, and clean layouts that prioritize readability and data organization with distinct sections for different types of information",
+      "acceptanceCriteria": [
+        "Color scheme evokes professionalism and trust suitable for an educational setting",
+        "Typography is highly legible with clear hierarchy",
+        "Layout provides clear visual separation between student info, activities, and reports",
+        "Design is consistent across all pages"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Define global CSS custom properties for the academic theme with warm earth tones and greens for primary colors, and warm neutrals for backgrounds and text. Set typography hierarchy with clear font sizes and weights for headings and body text. Apply these variables consistently across the application."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend Tailwind theme with custom colors for the academic palette (earth tones, greens, warm neutrals). Configure font families suitable for educational contexts with high legibility. Add custom spacing and border radius values for consistent layout separation."
+        },
+        {
+          "path": "frontend/src/components/Layout.tsx",
+          "operation": "create",
+          "description": "Create a shared layout component that provides consistent header, navigation, and container structure across all pages. Include professional branding elements and apply the academic theme styling. Ensure proper visual hierarchy and section separation."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wrap all routes with the Layout component to ensure consistent styling and navigation across the application."
+        }
+      ]
+    }
+  ]
+}
